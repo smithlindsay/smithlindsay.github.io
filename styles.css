@@ -315,6 +315,10 @@ section {
   font-size: 0.85rem;
 }
 
+.entry__link + .entry__link {
+  margin-left: 1.25rem;
+}
+
 .entry__title a::after,
 .entry__link::after {
   content: "";

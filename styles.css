@@ -290,6 +290,11 @@ section {
   font-weight: 700;
 }
 
+/* paper title with no link yet: matches link color */
+.entry__unlinked {
+  color: var(--mint);
+}
+
 .entry__index {
   opacity: 0.7;
   margin-right: 0.4em;
